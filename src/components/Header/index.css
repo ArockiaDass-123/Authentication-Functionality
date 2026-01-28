@@ -1,0 +1,15 @@
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+}
+
+.list-container {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.items {
+  margin-right: 20px;
+}
